@@ -1933,3 +1933,10 @@ Owner confirmed Cut to face in the DEV build. On LAPTOP-O8QBOF2P, validation of 
 Rollback on the disposable install restored 29,345 original files byte-for-byte. The only differences were 18 regenerated Python cache files. The test redirected updater state to its own folder; production 0.5.11 and shared updater state were untouched.
 
 The verified Windows artifact and SHA-256 sidecar are staged under the development checkout dist/validated-0.5.12-c3bddb5. The patch is 126258 bytes with SHA-256 e5bf67de2621de9e1befbe2816c2d8bf9ee3ebeed55043bc97c574b7363aa7a5. The earlier Linux-built candidate has a different hash; use the verified Windows artifact. No release was published. Next step is to publish that artifact and verify live Update-button delivery against a disposable 0.5.11 install.
+
+
+## 2026-11-14 — 0.5.12 published and online updater verified
+
+Design Native v0.5.12 is the latest public release. Both assets were uploaded from the validated Windows staging directory and verified against the GitHub asset digests before publication. The patch targets c3bddb59631d587c87b5071f3f352b11a833da67 and SHA-256 e5bf67de2621de9e1befbe2816c2d8bf9ee3ebeed55043bc97c574b7363aa7a5. On the disposable 0.5.11 copy, the installed AzUpdater.exe discovery and download methods fetched the live release and verified its bytes. The regular 0.5.11 installation is available for the owner to update via the Update button after saving designs.
+
+https://github.com/Mr-Azrack/FreeCAD-Az/releases/tag/v0.5.12
